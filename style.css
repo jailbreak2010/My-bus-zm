@@ -1,0 +1,87 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#f4f6f9;
+}
+
+header{
+  background:linear-gradient(to right,#0f4cdb,#162b75);
+  color:white;
+  padding:20px;
+}
+
+.logo-box{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo{
+  width:60px;
+}
+
+.hero{
+  text-align:center;
+  padding:50px 20px;
+}
+
+.hero h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:20px;
+  color:gray;
+}
+
+.bus-container{
+  width:90%;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:25px;
+  padding-bottom:40px;
+}
+
+.bus-card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.bus-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.bus-info{
+  padding:20px;
+}
+
+.bus-info h2{
+  margin-bottom:15px;
+}
+
+.bus-info p{
+  margin:10px 0;
+}
+
+.bus-info button{
+  width:100%;
+  margin-top:20px;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:#0f4cdb;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
